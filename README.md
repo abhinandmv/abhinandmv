@@ -52,7 +52,7 @@ class AboutMe:
 <table align="center">
   <tr>
     <td align="center" width="160"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=py,cpp,rust,kotlin,swift,cs&theme=dark" alt="Python, C++, Rust, Kotlin, Swift, C#"/>
+    <td><img src="https://skillicons.dev/icons?i=py,cpp,rust,kotlin,swift&theme=dark" alt="Python, C++, Rust, Kotlin, Swift"/>
       <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white" alt="SQL"/></td>
   </tr>
   <tr>
