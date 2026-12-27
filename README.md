@@ -17,7 +17,7 @@
 
 ## 🚀 About Me
 
-I'm a final-year Computer Science student at **SRM Institute of Science and Technology** who enjoys building real-world systems — from **distributed microservices** and **full-stack web apps** to **AI-powered pipelines**.
+I'm a final-year Computer Science student at **SRM Institute of Science and Technology** who enjoys building software people can install and use — from **mobile and desktop apps** to **full-stack web platforms** and **AI-powered pipelines**.
 
 ```python
 class AboutMe:
@@ -26,7 +26,7 @@ class AboutMe:
         self.role = "Full Stack & AI Developer"
         self.location = "India"
         self.education = "B.Tech CSE @ SRM IST (2023–2027)"
-        self.interests = ["Distributed Systems", "Cloud Architecture", "Applied AI", "Open Source"]
+        self.interests = ["Applied AI", "Desktop & Mobile Apps", "Distributed Systems", "Open Source"]
         self.research = {
             "paper": "Neural Image Compression (ECM Framework)",
             "role": "First Author",
@@ -35,12 +35,14 @@ class AboutMe:
         }
 
     def current_focus(self):
-        return "Building scalable backends and shipping AI features into real products"
+        return "Shipping useful apps and bringing AI features into real products"
 ```
 
-- 🔭 Currently building **Oweless** — an app that makes tracking shared expenses and settling up with friends effortless
-- 🟢 Built **[ColabSphere](https://colabsphere.com/)** — a platform that matches developers to open projects
-- 🌱 Learning more about **microservices, DevOps, and agentic AI**
+- 📱 Built **[OweLess](https://theoweless.com)** — split shared expenses and settle up with friends, live on [Google Play](https://play.google.com/store/apps/details?id=com.pairbyte.oweless) and the [App Store](https://apps.apple.com/us/app/oweless-split-expenses/id6834929835)
+- 🏝️ Built **[Dynook](https://abhinandmv.me/products/dynook)** — live activities and handy tools around your Mac's notch, on the [Mac App Store](https://apps.apple.com/app/dynook/id6835481039)
+- 🖼️ Built **[Wallpaper Frame](https://github.com/abhinandmv/wallpaper-frame)** — a lightweight live wallpaper engine for Windows, written in Rust
+- 🟢 Built **[ColabSphere](https://colabsphere.com/)** — a platform where developers find teammates and open projects
+- 🌱 Learning more about **Rust, DevOps, and agentic AI**
 - 🤝 Open to **collaborations, internships, and technical discussions**
 
 ---
@@ -50,17 +52,17 @@ class AboutMe:
 <table align="center">
   <tr>
     <td align="center" width="160"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=py,cpp&theme=dark" alt="Languages"/>
+    <td><img src="https://skillicons.dev/icons?i=py,cpp,rust,kotlin,swift,cs&theme=dark" alt="Python, C++, Rust, Kotlin, Swift, C#"/>
       <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white" alt="SQL"/></td>
   </tr>
   <tr>
     <td align="center"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,js,ts,bootstrap,html,css&theme=dark" alt="Frontend"/>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,svelte,tailwind,js,ts,bootstrap,html,css&theme=dark" alt="Frontend"/>
       <img src="https://img.shields.io/badge/EJS-B4CA65?style=flat-square&logoColor=white" alt="EJS"/></td>
   </tr>
   <tr>
     <td align="center"><b>Backend &amp;<br/>Distributed</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,flask,rabbitmq,redis&theme=dark" alt="Backend"/>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,rabbitmq,redis&theme=dark" alt="Backend"/>
       <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.io"/></td>
   </tr>
   <tr>
